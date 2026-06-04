@@ -7,7 +7,7 @@
     "android": "expo start --android",
     "ios": "expo start --ios",
     "web": "expo start --web",
-    "build": "expo export:web --output-dir web-build --public-url ./"
+    "build": "npm exec expo export:web --output-dir web-build --public-url ./"
   },
   "dependencies": {
     "@expo/html-elements": "^0.5.1",
@@ -51,7 +51,8 @@
     "react-redux": "^8.1.3"
   },
   "devDependencies": {
-    "@babel/core": "^7.20.0"
+    "@babel/core": "^7.20.0",
+    "expo-cli": "^6.0.0"
   },
   "private": true
 }
